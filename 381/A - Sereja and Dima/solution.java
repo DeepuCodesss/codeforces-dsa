@@ -5,31 +5,25 @@ public class Main {
         Scanner sc = new Scanner(System.in);
  
         int n = sc.nextInt();
- 
-        int[] arr = new int[n];
+        int[] a = new int[n];
  
         for (int i = 0; i < n; i++) {
-            arr[i] = sc.nextInt();
+            a[i] = sc.nextInt();
         }
  
         int left = 0;
         int right = n - 1;
- 
         int sereja = 0;
         int dima = 0;
- 
         int turn = 0;
  
         while (left <= right) {
- 
             int picked;
  
-            if (arr[left] > arr[right]) {
-                picked = arr[left];
-                left++;
+            if (a[left] > a[right]) {
+                picked = a[left++];
             } else {
-                picked = arr[right];
-                right--;
+                picked = a[right--];
             }
  
             if (turn % 2 == 0) {
@@ -42,7 +36,5 @@ public class Main {
         }
  
         System.out.println(sereja + " " + dima);
- 
-        sc.close();
     }
 }
