@@ -1,36 +1,27 @@
-import java.io.*;
-import java.util.*;
+import java.util.Scanner;
  
 public class Main {
-    public static void main(String[] args) throws IOException {
-        BufferedReader br = new BufferedReader(
-            new InputStreamReader(System.in)
-        );
- 
-        int t = Integer.parseInt(br.readLine().trim());
- 
-        StringBuilder sb = new StringBuilder();
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        StringBuilder out = new StringBuilder();
  
         while (t-- > 0) {
-            int n = Integer.parseInt(br.readLine().trim());
- 
+            int n = sc.nextInt();
             int current = n;
- 
-            sb.append(2).append('
-');
+            StringBuilder operations = new StringBuilder();
  
             for (int i = n - 1; i >= 1; i--) {
- 
-                sb.append(current)
-                  .append(" ")
-                  .append(i)
-                  .append('
+                operations.append(current).append(" ").append(i).append('
 ');
- 
                 current = (current + i + 1) / 2;
             }
+ 
+            out.append(current).append('
+');
+            out.append(operations);
         }
  
-        System.out.print(sb);
+        System.out.print(out);
     }
 }
