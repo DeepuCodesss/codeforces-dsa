@@ -6,24 +6,24 @@
 
 | Total Problems | Topics |
 |---|---|
-| 19 | 12 |
+| 21 | 12 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [binary search](#binary-search) (1)
+- [binary search](#binary-search) (2)
 - [brute force](#brute-force) (1)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (6)
 - [dp](#dp) (4)
-- [greedy](#greedy) (6)
-- [implementation](#implementation) (13)
+- [greedy](#greedy) (7)
+- [implementation](#implementation) (14)
 - [math](#math) (4)
-- [sortings](#sortings) (1)
-- [two pointers](#two-pointers) (10)
+- [sortings](#sortings) (2)
+- [two pointers](#two-pointers) (12)
 
 ---
 
@@ -38,6 +38,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1006C | [Three Parts of the Array](https://codeforces.com/contest/1006/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1006/C%20-%20Three%20Parts%20of%20the%20Array/solution.java) |
+| 1692E | [Binary Deque](https://codeforces.com/contest/1692/problem/E) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1692/E%20-%20Binary%20Deque/solution.java) |
 
 ### brute force
 
@@ -85,6 +86,7 @@
 | 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1656B | [Subtract Operation](https://codeforces.com/contest/1656/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1656/B%20-%20Subtract%20Operation/solution.java) |
+| 1729D | [Friends and the Restaurant](https://codeforces.com/contest/1729/problem/D) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1729/D%20-%20Friends%20and%20the%20Restaurant/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 
@@ -102,6 +104,7 @@
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
+| 1692E | [Binary Deque](https://codeforces.com/contest/1692/problem/E) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1692/E%20-%20Binary%20Deque/solution.java) |
 | 1760D | [Challenging Valleys](https://codeforces.com/contest/1760/problem/D) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1760/D%20-%20Challenging%20Valleys/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
@@ -119,6 +122,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1729D | [Friends and the Restaurant](https://codeforces.com/contest/1729/problem/D) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1729/D%20-%20Friends%20and%20the%20Restaurant/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 
 ### two pointers
@@ -131,6 +135,8 @@
 | 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
 | 1656B | [Subtract Operation](https://codeforces.com/contest/1656/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1656/B%20-%20Subtract%20Operation/solution.java) |
+| 1692E | [Binary Deque](https://codeforces.com/contest/1692/problem/E) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1692/E%20-%20Binary%20Deque/solution.java) |
+| 1729D | [Friends and the Restaurant](https://codeforces.com/contest/1729/problem/D) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1729/D%20-%20Friends%20and%20the%20Restaurant/solution.java) |
 | 1760D | [Challenging Valleys](https://codeforces.com/contest/1760/problem/D) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1760/D%20-%20Challenging%20Valleys/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
