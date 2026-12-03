@@ -6,23 +6,24 @@
 
 | Total Problems | Topics |
 |---|---|
-| 17 | 11 |
+| 19 | 12 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
+- [binary search](#binary-search) (1)
 - [brute force](#brute-force) (1)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
-- [data structures](#data-structures) (5)
-- [dp](#dp) (3)
-- [greedy](#greedy) (5)
+- [data structures](#data-structures) (6)
+- [dp](#dp) (4)
+- [greedy](#greedy) (6)
 - [implementation](#implementation) (13)
 - [math](#math) (4)
 - [sortings](#sortings) (1)
-- [two pointers](#two-pointers) (8)
+- [two pointers](#two-pointers) (10)
 
 ---
 
@@ -31,6 +32,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/158/A%20-%20Next%20Round/solution.java) |
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1006C | [Three Parts of the Array](https://codeforces.com/contest/1006/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1006/C%20-%20Three%20Parts%20of%20the%20Array/solution.java) |
 
 ### brute force
 
@@ -55,6 +62,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
+| 1006C | [Three Parts of the Array](https://codeforces.com/contest/1006/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1006/C%20-%20Three%20Parts%20of%20the%20Array/solution.java) |
 | 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1656B | [Subtract Operation](https://codeforces.com/contest/1656/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1656/B%20-%20Subtract%20Operation/solution.java) |
@@ -66,6 +74,7 @@
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
+| 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.java) |
 | 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 
 ### greedy
@@ -73,6 +82,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
+| 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1656B | [Subtract Operation](https://codeforces.com/contest/1656/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1656/B%20-%20Subtract%20Operation/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
@@ -117,6 +127,8 @@
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
+| 1006C | [Three Parts of the Array](https://codeforces.com/contest/1006/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1006/C%20-%20Three%20Parts%20of%20the%20Array/solution.java) |
+| 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
 | 1656B | [Subtract Operation](https://codeforces.com/contest/1656/problem/B) | 1100 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1656/B%20-%20Subtract%20Operation/solution.java) |
 | 1760D | [Challenging Valleys](https://codeforces.com/contest/1760/problem/D) | 1000 | [Java 21](https://github.com/DeepuCodesss/codeforces-dsa/blob/HEAD/1760/D%20-%20Challenging%20Valleys/solution.java) |
